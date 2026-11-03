@@ -1,1 +1,1 @@
-Welcome to the Lamina wiki!
+[Community benchmarks](https://github.com/eddoursul/Lamina/wiki/Community-benchmarks)
